@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h1>Generate a<br /><span>random password</span></h1>
+    <p>Never use the insecure password again.</p>
+    <fieldset>
+      <legend>Fill the required option to generate the password</legend>
+      <form>
+        <label
+          >Choose the legth of the password (<span id="range-num">15</span
+          >):</label
+        ><br />
+        <input
+          type="range"
+          min="5"
+          max="100"
+          value="15"
+          step="1"
+          class="range-input"
+          id="range"
+        />
+
+        <p>Chosse the password element:</p>
+        <input type="Checkbox" id="uper-check" />
+        <label>A - Z</label> <br />
+        <input type="Checkbox" id="lower-check" />
+        <label>a - z</label> <br />
+        <input type="Checkbox" id="num-check" />
+        <label>0 - 9</label> <br />
+        <input type="checkbox" id="special-check" />
+        <label>Special character ("!", ".", "/", etc)</label>
+      </form>
+    </fieldset>
+    <button>Generate Password</button><br />
+    <div class="password" id="pass1"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
